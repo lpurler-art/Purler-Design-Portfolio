@@ -1,0 +1,26 @@
+{
+  "title": "Natural Oak Living Room",
+  "room": "Living room",
+  "anchor": "Natural oak flooring",
+  "anchor_description": "Light natural oak with a warm, softly golden-beige cast and visible linear grain. Assumed matte, low-contrast finish; confirm against a physical sample.",
+  "undertone": "Warm-neutral",
+  "undertone_evidence": "Natural oak is typically warm; the exact finish and light are not shown, so treat this as a working assumption.",
+  "direction": "Quiet organic modern",
+  "relationships": "Warm analogous neutrals create continuity with the oak; muted green adds a restrained complementary note; charcoal provides a small grounding contrast.",
+  "palette": [
+    {"name":"Linen White","hex":"F3EEE4","role":"Primary wall","use":"Main walls; a soft, warm backdrop for the oak."},
+    {"name":"Mushroom Taupe","hex":"B7A895","role":"Secondary","use":"Upholstery or a secondary painted surface."},
+    {"name":"Sage Leaf","hex":"87927A","role":"Accent","use":"Pillows, art, or a small upholstered accent."},
+    {"name":"Warm Putty","hex":"D7CDBD","role":"Neutral support","use":"Curtains, rugs, or larger soft furnishings."},
+    {"name":"Soft Charcoal","hex":"454641","role":"Contrast","use":"Small metal details, frames, or a limited grounding accent."}
+  ],
+  "finishes": [
+    {"name":"Oak","detail":"Keep the floor as the light wood anchor; choose adjacent furniture in a close or clearly deeper value, avoiding a near-match with a conflicting undertone."},
+    {"name":"Stone","detail":"Honed warm limestone or softly veined ivory stone; keep pattern movement quiet."},
+    {"name":"Metal","detail":"Aged brass for warmth, or soft black in small, repeated details."},
+    {"name":"Textiles","detail":"Linen, wool, and cotton in cream, putty, and muted sage; use tactile texture rather than competing prints."},
+    {"name":"Paint sheen","detail":"Matte or eggshell on walls; confirm cleanability and sample in place."}
+  ],
+  "rationale": "Warm, low-contrast neutrals echo the oak without matching it exactly. Muted sage brings a calm color note, while small charcoal accents define the room. Layered natural textures give depth without competing with the floor grain.",
+  "sampling_note": "HEX values are screen approximations, not paint formulas. Test physical paint and finish samples beside the oak in the room's lighting at different times of day."
+}
