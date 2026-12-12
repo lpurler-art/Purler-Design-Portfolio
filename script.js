@@ -3,7 +3,7 @@
   if (canvas) {
     const ctx = canvas.getContext('2d');
     let marks = [];
-    const colors = ['#fa5260', '#6989ff', '#e9d8c5', '#d64c77'];
+    const colors = ['#62CBC9', '#62CBC9', '#e9d8c5', '#62CBC9'];
     function resize() {
       const rect = canvas.getBoundingClientRect();
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
